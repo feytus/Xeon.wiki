@@ -13,6 +13,3 @@ git clone https://github.com/feytus/Xeon.git
 2. **Run ``setup.py`` and follow instructions**
 
 3. **To configure the bot for  the server** run the command ``/config_server``
-
-## License
-Released under **MIT** license
